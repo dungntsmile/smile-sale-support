@@ -1,1 +1,0 @@
-# smile-sale-support
